@@ -279,7 +279,9 @@ translation-bot/
 - [Supported Language Codes](https://docs.aws.amazon.com/translate/latest/dg/what-is-languages.html)
 
 ---
-Appendix
+
+## Appendix
+
 <img width="341" height="682" alt="Screenshot From 2026-05-16 14-26-33" src="https://github.com/user-attachments/assets/f89f5fb6-bd67-4df9-80b1-57746e9eb512" />
 <img width="1632" height="829" alt="Screenshot From 2026-05-15 15-36-24" src="https://github.com/user-attachments/assets/3fa174ea-48cd-4cef-969b-23ebc58122b7" />
 <img width="1106" height="807" alt="Screenshot From 2026-05-15 23-51-45" src="https://github.com/user-attachments/assets/01ea3f08-75aa-45c5-b25f-70ed264958e5" />
